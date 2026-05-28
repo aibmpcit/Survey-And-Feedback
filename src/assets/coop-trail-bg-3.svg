@@ -1,0 +1,15 @@
+<svg width="360" height="220" viewBox="0 0 360 220" xmlns="http://www.w3.org/2000/svg">
+  <linearGradient id="neo" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#475a66"/>
+    <stop offset="100%" stop-color="#1e2a34"/>
+  </linearGradient>
+  <rect width="360" height="220" fill="url(#neo)"/>
+  <g fill="#f15a24" opacity="0.86">
+    <rect x="18" y="30" width="18" height="148" rx="2"/>
+    <rect x="50" y="22" width="16" height="130" rx="2"/>
+    <rect x="86" y="44" width="20" height="154" rx="2"/>
+    <rect x="312" y="38" width="18" height="170" rx="2"/>
+  </g>
+  <circle cx="190" cy="128" r="38" fill="#f15a24" opacity="0.48"/>
+  <rect x="146" y="82" width="92" height="118" fill="#293642" opacity="0.82"/>
+</svg>

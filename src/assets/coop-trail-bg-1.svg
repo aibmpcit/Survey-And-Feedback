@@ -1,0 +1,13 @@
+<svg width="360" height="220" viewBox="0 0 360 220" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="seaSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e9bd0"/>
+      <stop offset="58%" stop-color="#7dd0ef"/>
+      <stop offset="100%" stop-color="#8fe7f3"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="220" fill="url(#seaSky)"/>
+  <path d="M0 120 L36 108 L72 118 L108 104 L146 118 L182 100 L220 115 L258 106 L296 118 L332 108 L360 116 L360 168 L0 168 Z" fill="#f2bf88"/>
+  <path d="M0 145 Q70 134 140 148 T280 150 T360 147 L360 220 L0 220 Z" fill="#7edbe8"/>
+  <path d="M0 154 Q55 145 112 155 T220 156 T360 155" stroke="#d9fdff" stroke-width="3" fill="none" opacity="0.85"/>
+</svg>

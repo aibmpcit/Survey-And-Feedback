@@ -1,0 +1,16 @@
+<svg width="360" height="220" viewBox="0 0 360 220" xmlns="http://www.w3.org/2000/svg">
+  <linearGradient id="aurora" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#0a1f39"/>
+    <stop offset="100%" stop-color="#153659"/>
+  </linearGradient>
+  <rect width="360" height="220" fill="url(#aurora)"/>
+  <path d="M0 56 C62 18 118 24 178 66 C220 95 274 98 360 42" stroke="#7df9ff" stroke-width="9" fill="none" opacity="0.5"/>
+  <g fill="#18324e">
+    <path d="M0 220 L30 150 L65 220 Z"/>
+    <path d="M52 220 L90 132 L130 220 Z"/>
+    <path d="M118 220 L158 146 L194 220 Z"/>
+    <path d="M182 220 L225 136 L268 220 Z"/>
+    <path d="M255 220 L300 148 L338 220 Z"/>
+    <path d="M318 220 L350 136 L360 220 Z"/>
+  </g>
+</svg>

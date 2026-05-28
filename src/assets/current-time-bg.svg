@@ -1,0 +1,43 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Blue mountain landscape">
+  <defs>
+    <linearGradient id="skyTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c6d2e2"/>
+      <stop offset="45%" stop-color="#a6b7cf"/>
+      <stop offset="100%" stop-color="#7c98c1"/>
+    </linearGradient>
+    <linearGradient id="fogBand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(226,235,247,0.65)"/>
+      <stop offset="100%" stop-color="rgba(184,205,231,0)"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#skyTop)"/>
+
+  <g opacity="0.65" fill="#e9e0df">
+    <path d="M0 130 Q220 90 430 120 T860 130 T1290 120 T1920 125 L1920 210 L0 210 Z"/>
+    <path d="M0 220 Q260 190 520 220 T980 230 T1440 215 T1920 225 L1920 280 L0 280 Z" opacity="0.6"/>
+  </g>
+
+  <g>
+    <path d="M0 560 L120 470 L210 520 L320 430 L430 520 L560 410 L690 540 L820 430 L980 560 L1140 400 L1320 550 L1490 420 L1650 560 L1780 470 L1920 560 L1920 760 L0 760 Z" fill="#7b93bb"/>
+    <path d="M230 500 L320 430 L430 520 Z" fill="#dce7f7" opacity="0.65"/>
+    <path d="M535 430 L560 410 L610 470 Z" fill="#deebfa" opacity="0.6"/>
+    <path d="M1080 450 L1140 400 L1210 500 Z" fill="#d9e6f8" opacity="0.6"/>
+    <path d="M1430 470 L1490 420 L1560 520 Z" fill="#d7e4f6" opacity="0.58"/>
+  </g>
+
+  <rect x="0" y="600" width="1920" height="120" fill="url(#fogBand)"/>
+
+  <g>
+    <path d="M0 700 L140 640 L290 720 L420 620 L560 720 L720 600 L900 735 L1090 600 L1250 730 L1430 620 L1600 750 L1760 640 L1920 730 L1920 900 L0 900 Z" fill="#5a79ae"/>
+    <path d="M0 790 L150 730 L310 820 L470 715 L650 840 L830 710 L1020 860 L1180 730 L1350 870 L1540 740 L1710 860 L1920 760 L1920 940 L0 940 Z" fill="#4466a1" opacity="0.95"/>
+  </g>
+
+  <g fill="#294983">
+    <path d="M0 860 L190 790 L350 900 L540 780 L760 920 L950 790 L1170 940 L1370 820 L1600 960 L1790 840 L1920 900 L1920 1080 L0 1080 Z"/>
+  </g>
+
+  <g fill="#1c3568">
+    <path d="M0 980 L140 930 L280 1010 L420 920 L590 1040 L760 940 L920 1060 L1100 950 L1280 1080 L1460 980 L1660 1080 L1820 980 L1920 1020 L1920 1080 L0 1080 Z"/>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg width="360" height="220" viewBox="0 0 360 220" xmlns="http://www.w3.org/2000/svg">
+  <rect width="360" height="220" fill="#1d2a3d"/>
+  <g stroke="#ffac2c" stroke-width="2.2">
+    <path d="M0 192 C50 145 95 126 140 102 C175 84 214 76 248 56 C290 30 326 20 360 8" fill="none"/>
+    <path d="M0 204 C58 162 106 142 152 118 C185 101 228 88 262 68 C300 46 330 34 360 22" fill="none" opacity="0.9"/>
+  </g>
+  <g stroke="#3e4f68" stroke-width="5" opacity="0.72">
+    <line x1="32" y1="0" x2="32" y2="220"/>
+    <line x1="82" y1="0" x2="82" y2="220"/>
+    <line x1="136" y1="0" x2="136" y2="220"/>
+    <line x1="192" y1="0" x2="192" y2="220"/>
+    <line x1="246" y1="0" x2="246" y2="220"/>
+    <line x1="304" y1="0" x2="304" y2="220"/>
+  </g>
+</svg>

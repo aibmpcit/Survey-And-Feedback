@@ -1,0 +1,13 @@
+<svg width="360" height="220" viewBox="0 0 360 220" xmlns="http://www.w3.org/2000/svg">
+  <linearGradient id="caveSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#6da4cf"/>
+    <stop offset="100%" stop-color="#ffc96a"/>
+  </linearGradient>
+  <rect width="360" height="220" fill="url(#caveSky)"/>
+  <path d="M0 0 L120 0 L78 54 L18 68 Z" fill="#5d3a22"/>
+  <path d="M360 0 L236 0 L284 52 L346 66 Z" fill="#5d3a22"/>
+  <path d="M0 220 L0 96 L58 110 L72 220 Z" fill="#4b2e1b"/>
+  <path d="M360 220 L360 104 L316 112 L300 220 Z" fill="#4b2e1b"/>
+  <path d="M0 182 Q62 168 124 182 T250 184 T360 178 L360 220 L0 220 Z" fill="#3a5e86"/>
+  <path d="M0 196 Q58 186 120 198 T236 200 T360 194" stroke="#93c4e0" stroke-width="3" fill="none" opacity="0.65"/>
+</svg>

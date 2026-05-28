@@ -1,0 +1,46 @@
+<svg width="384" height="265" viewBox="0 0 384 265" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Rising bar chart">
+  <defs>
+    <linearGradient id="bgDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#050505"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <linearGradient id="barNeon" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#72ef1b"/>
+      <stop offset="100%" stop-color="#9cff20"/>
+    </linearGradient>
+    <filter id="neonGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="lineGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.1" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="384" height="265" fill="url(#bgDark)"/>
+
+  <g fill="url(#barNeon)" filter="url(#neonGlow)">
+    <rect x="62" y="222" width="13" height="13"/>
+    <rect x="82" y="214" width="13" height="21"/>
+    <rect x="102" y="203" width="13" height="32"/>
+    <rect x="122" y="190" width="13" height="45"/>
+    <rect x="142" y="176" width="13" height="59"/>
+    <rect x="162" y="165" width="13" height="70"/>
+    <rect x="182" y="152" width="13" height="83"/>
+    <rect x="202" y="141" width="13" height="94"/>
+    <rect x="222" y="126" width="13" height="109"/>
+    <rect x="242" y="113" width="13" height="122"/>
+    <rect x="262" y="96" width="13" height="139"/>
+    <rect x="282" y="76" width="13" height="159"/>
+  </g>
+
+  <path d="M66 214 L106 190 L145 168 L182 145 L218 121 L252 96 L277 78" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" filter="url(#lineGlow)"/>
+  <path d="M268 77 L282 74 L274 88" fill="#ffffff" filter="url(#lineGlow)"/>
+</svg>
